@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Lipi Keyboard</string>
+    <string name="ime_service_name">Lipi Bangla-English Keyboard</string>
+    <string name="ime_subtype_en_us">English (US)</string>
+    <string name="ime_subtype_bn_bd">বাংলা (Avro Phonetic)</string>
+
+    <string name="mode_translation">Translation</string>
+    <string name="mode_translation_bn">ট্রান্সলেশন</string>
+    <string name="mode_proverbs">Proverbs</string>
+    <string name="mode_proverbs_bn">প্রবাদ</string>
+    <string name="mode_english">English</string>
+    <string name="mode_english_bn">ইংলিশ</string>
+
+    <string name="cd_swap_languages">Swap source and target languages</string>
+    <string name="cd_open_history">Open history and favorites</string>
+    <string name="cd_open_settings">Open keyboard settings</string>
+    <string name="cd_close_sheet">Close panel</string>
+    <string name="cd_backspace">Delete character</string>
+    <string name="cd_shift">Toggle shift or caps lock</string>
+    <string name="cd_enter">Enter or confirm</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_favorite_toggle">Toggle favorite</string>
+    <string name="cd_clear_input">Clear input text</string>
+    <string name="cd_toggle_avro">Toggle Avro phonetic Bangla mode</string>
+    <string name="cd_toggle_keyboard">Toggle keyboard visibility</string>
+    <string name="cd_hide_panel">Return to keys</string>
+
+    <string name="action_translate">Translate</string>
+    <string name="action_insert">Insert</string>
+    <string name="action_insert_plus">Insert + Meaning</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_fix_grammar">Fix Grammar</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_enable_ime">Enable System Keyboard</string>
+    <string name="action_select_ime">Switch Keyboard</string>
+    <string name="action_retry">Retry</string>
+
+    <string name="notice_offline_ai">Sample/offline mode active. Live AI translation and rewriting require Firebase AI Logic or your own proxy API.</string>
+    <string name="empty_editor_hint">Tap the keys below to type in English or Avro Bangla (e.g. \"ami bhalo achi\")…</string>
+    <string name="copied_snackbar">Copied to clipboard</string>
+    <string name="inserted_snackbar">Inserted into input</string>
+    <string name="history_cleared_snackbar">History cleared</string>
+</resources>

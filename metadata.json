@@ -1,0 +1,6 @@
+{
+  "name": "Lipi Keyboard",
+  "description": "Bangla-English translation keyboard with live translation, bilingual proverbs bank, Avro-style phonetic typing, and smart English tone rewriting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
